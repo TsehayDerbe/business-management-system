@@ -102,5 +102,4 @@ The suite has 69 tests covering the stock logic, transfers and discrepancies, ro
 - REST API and a Next.js frontend
 
 ## Author
-
 **Tsehay Derbe** | Software Engineer | [LinkedIn](https://www.linkedin.com/in/tsehay-derbe-33b1a1246)
